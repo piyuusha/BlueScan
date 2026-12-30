@@ -1,0 +1,66 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+*.egg-info/
+*.egg
+dist/
+build/
+.cache/
+
+# ── Virtual Environments ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── YOLOv8 / Ultralytics ─────────────────────────────────────────────────────
+# Pre-trained base weights (re-downloadable from Ultralytics)
+yolov8*.pt
+yolo*.pt
+*.weights
+
+# Training runs — keep result images/CSV but skip huge weight files
+runs/detect/**/weights/epoch*.pt
+runs/detect/**/weights/last.pt
+
+# Uncomment the line below to ALSO exclude best.pt (use Git LFS instead)
+# runs/detect/**/weights/best.pt
+
+# ── Large data files ─────────────────────────────────────────────────────────
+# Raw dataset archives
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# ── Reports & temp outputs ───────────────────────────────────────────────────
+reports/temp/
+*.tmp
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS generated ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Streamlit ────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml

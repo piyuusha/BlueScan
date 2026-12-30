@@ -1,0 +1,32 @@
+path: G:\study\MP4\PlastiDetect
+train: data/images/train
+val: data/images/val
+test: null
+nc: 5
+names:
+  0: fiber
+  1: bead
+  2: fragment
+  3: debris
+  4: film
+colors:
+  fiber:
+  - 255
+  - 107
+  - 107
+  bead:
+  - 78
+  - 205
+  - 196
+  fragment:
+  - 255
+  - 230
+  - 109
+  debris:
+  - 199
+  - 125
+  - 255
+  film:
+  - 107
+  - 203
+  - 119
